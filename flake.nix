@@ -10,7 +10,7 @@
     pkgs = import nixpkgs { inherit system; };
   in {
     devShells.${system}.default = pkgs.mkShell {
-      packages = with pkgs; [ gdb opencv ];
+      packages = with pkgs; [ gdb opencv cmake ];
       shellHook = ''
         echo "Nix shell started"
       '';
